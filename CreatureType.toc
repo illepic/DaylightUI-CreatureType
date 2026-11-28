@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Creature Type (DaylightUI Plugin)
+## Notes: An extra text for Daylight UI's unit frames: a mob's creature type (Demon, Undead, Beast...) or a player's race.
+## Author: Garreth Stonecrash
+## Version: 1.0.0
+## Dependencies: DaylightUI
+## Category: DaylightUI Plugins
+## Group: CreatureType
+## X-License: GPL-3.0-or-later
+## X-Website: https://github.com/illepic/DaylightUI-CreatureType
+
+CreatureType.lua
